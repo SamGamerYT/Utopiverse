@@ -2,7 +2,7 @@
 > :grass: Updated the **Envoy Events** broadcasts & chat messages.
 > :grass: Updated the **Chat Games** broadcasts & chat messages.
 > :grass: Fixed an issue where some **Rank Roles** had extra spaces in chat. Rankup messages now have tier-specific colors.
-> :grass: 
+> :grass: Fixed an issue where **"/sellg"** wasn't working properly and players weren't receiving money from sales.
 > :grass: 
 > :grass: 
 > :grass: 
