@@ -4,7 +4,7 @@
 > :grass: Fixed an issue where some **Rank Roles** had extra spaces in chat. Rankup messages now have tier-specific colors.
 > :grass: Fixed an issue where **"/sellg"** wasn't working properly and players weren't receiving money from sales.
 > :grass: Added the **Mystery Machine** in front of the **Bank Zone**! Use any type of Mystery Coin to claim random rewards!
-> :grass: 
+> :grass: Fixed **"/warp petshop"** not working properly.
 > :grass: 
 > :grass: 
 > :grass: 
