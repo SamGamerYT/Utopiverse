@@ -1,7 +1,7 @@
 **Patch/Changes 2.1.01** *[Oneblock]*
 > :grass: Significantly reduced the health of **Naughty Arena Bosses** to ensure players can complete the challenge if they're strong enough.
-> :grass: 
-> :grass: 
+> :grass: Added the **Santa's Favour** mechanic! Each day you're marked as Naughty, your chance of being Nice increases by **5%**, up to a maximum bonus of **20%**.
+> :grass: Added the **Christmas Event Journal**, allowing you to look back at what happened on specific dates, starting with the 2026 Christmas Event!
 > :grass: 
 > :grass: 
 > :grass: 
