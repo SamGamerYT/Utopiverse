@@ -5,7 +5,7 @@
 > :grass: Fixed an issue where **"/sellg"** wasn't working properly and players weren't receiving money from sales.
 > :grass: Added the **Mystery Machine** in front of the **Bank Zone**! Use any type of Mystery Coin to claim random rewards!
 > :grass: Fixed **"/warp petshop"** not working properly.
-> :grass: 
+> :grass: Added the **Christmas Event** at **"/spawn"**, featuring a brand new **Naughty or Nice** system! We hope you enjoy it!
 > :grass: 
 > :grass: 
 > :grass: 
