@@ -6,7 +6,7 @@
 > :grass: Added the **Mystery Machine** in front of the **Bank Zone**! Use any type of Mystery Coin to claim random rewards!
 > :grass: Fixed **"/warp petshop"** not working properly.
 > :grass: Added the **Christmas Event** at **"/spawn"**, featuring a brand new **Naughty or Nice** system! We hope you enjoy it!
-> :grass: 
+> :grass: Added the **Vehicle Lootbox** at **"/lootbox"**.
 > :grass: 
 > :grass: 
 > :grass: 
