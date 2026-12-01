@@ -7,58 +7,5 @@
 > :grass: Fixed **"/warp petshop"** not working properly.
 > :grass: Added the **Christmas Event** at **"/spawn"**, featuring a brand new **Naughty or Nice** system! We hope you enjoy it!
 > :grass: Added the **Vehicle Lootbox** at **"/lootbox"**.
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> 
-> **SERVER SHOP**
-> :grass: 
-> 
-> **FARMING**
-> :grass: 
-> 
-> **PHASES**
-> :grass: 
-> 
-> :Sparkles: [Store] 
-> 
-> **DUNGEON**
-> :grass: 
-> 
-> **COAL DUNGEON**
-> :grass: 
-> 
-> **CAVE DUNGEON**
-> :grass: 
-> 
-> **HOLOGRAMS**
-> :grass: 
-> 
-> **ISLAND**
-> :grass: 
-> 
-> **BANK**
-> :grass: 
-> 
-> **BLACKSMITH**
-> :grass: 
-> :grass: 
-> 
-> **REFINESHOP**
-> :grass: 
 >  
 > **[ @Changelogs ]**
