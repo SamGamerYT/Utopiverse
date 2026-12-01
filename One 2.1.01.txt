@@ -1,5 +1,5 @@
 **Patch/Changes 2.1.01** *[Oneblock]*
-> :grass: 
+> :grass: Significantly reduced the health of **Naughty Arena Bosses** to ensure players can complete the challenge if they're strong enough.
 > :grass: 
 > :grass: 
 > :grass: 
