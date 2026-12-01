@@ -8,7 +8,7 @@
 > :shiny: [Survival] Added the **Christmas Event** at **"/spawn"**, featuring a brand new **Naughty or Nice** system! We hope you enjoy it!
 > :shiny: [Survival] Added new **Tournaments** for **December**.
 > :shiny: [Survival] Added the **Vehicle Lootbox** at **"/lootbox"**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Fixed an issue where players could take items out of shelves.
 > 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
