@@ -5,9 +5,9 @@
 > :shiny: [Survival] Added **Live World Map** information in front of the **Bank Zone**.
 > :shiny: [Survival] Fixed the **Furniture Shop** not working properly. **Hotel Furniture** has also been re-enabled.
 > :shiny: [Survival] Added the **Mystery Machine**! Use any type of Mystery Coin to claim random rewards!
-> :shiny: [Survival] Added the **Christmas Event** at **"/spawn"**, featuring a brand-new **Naughty or Nice** system! We hope you enjoy it!
+> :shiny: [Survival] Added the **Christmas Event** at **"/spawn"**, featuring a brand new **Naughty or Nice** system! We hope you enjoy it!
 > :shiny: [Survival] Added new **Tournaments** for **December**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added the **Vehicle Lootbox** at **"/lootbox"**.
 > :shiny: [Survival] 
 > 
 > :shiny: [Survival] 
