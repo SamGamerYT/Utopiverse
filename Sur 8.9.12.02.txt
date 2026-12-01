@@ -1,5 +1,5 @@
 **Patch/Changes 8.9.12.02** *(Network Changes)*
-> :shiny: [Survival] 
+> :shiny: [Survival] Added the **Santa's Favour** mechanic! Each day you're marked as Naughty, your chance of being Nice increases by **5%**, up to a maximum bonus of **20%**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
