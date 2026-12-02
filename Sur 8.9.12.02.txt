@@ -1,7 +1,7 @@
 **Patch/Changes 8.9.12.02** *(Network Changes)*
 > :shiny: [Survival] Added the **Santa's Favour** mechanic! Each day you're marked as Naughty, your chance of being Nice increases by **5%**, up to a maximum bonus of **20%**.
 > :shiny: [Survival] Added the **Christmas Event Journal**, allowing you to look back at what happened on specific dates, starting with the 2026 Christmas Event!
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **Overall Christmas Event Statistics**, allowing players to view the total claims made by everyone who participated in the event!
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
