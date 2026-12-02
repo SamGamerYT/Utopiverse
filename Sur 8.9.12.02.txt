@@ -77,6 +77,7 @@
 > :shiny: [Survival] 
 > 
 > **DUNGEON FROST CHANGES**
+> :shiny: [Survival] Fixed **Consumables, Repair Stones & other redeemable items** not working in the **Frost Dungeon Spawn Zone**.
 > :shiny: [Survival] 
 > 
 > **DUNGEON VOLCANO CHANGES**
