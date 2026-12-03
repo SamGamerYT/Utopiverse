@@ -3,7 +3,7 @@
 > :shiny: [Survival] Added the **Christmas Event Journal**, allowing you to look back at what happened on specific dates, starting with the 2026 Christmas Event!
 > :shiny: [Survival] Added **Overall Christmas Event Statistics**, allowing players to view the total claims made by everyone who participated in the event!
 > :shiny: [Survival] Removed **Arrow Speed** stat from **Gravesurge Bow**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Increased **Random Teleportation** radius from **12000x12000** to **14000x14000**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
