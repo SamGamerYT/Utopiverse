@@ -5,7 +5,7 @@
 > :grass: Fixed an issue where players could take items out of shelves at **Naughty or Nice** Event Zone.
 > :grass: Added **Overall Christmas Event Statistics**, allowing players to view the total claims made by everyone who participated in the event!
 > :grass: Added **"/warp events"** for quick navigation to **Christmas Event**.
-> :grass: 
+> :grass: Added **Christmas 2026 Monthlycrate**.
 > :grass: 
 > :grass: 
 > :grass: 
