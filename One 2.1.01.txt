@@ -4,7 +4,7 @@
 > :grass: Added the **Christmas Event Journal**, allowing you to look back at what happened on specific dates, starting with the 2026 Christmas Event!
 > :grass: Fixed an issue where players could take items out of shelves at **Naughty or Nice** Event Zone.
 > :grass: Added **Overall Christmas Event Statistics**, allowing players to view the total claims made by everyone who participated in the event!
-> :grass: 
+> :grass: Added **"/warp events"** for quick navigation to **Christmas Event**.
 > :grass: 
 > :grass: 
 > :grass: 
