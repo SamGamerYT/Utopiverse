@@ -86,7 +86,8 @@
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
-> :computer: [Website] Fixed **Hover Info Card** being buggy on **Live Map** website.
+> :computer: [Website] Fixed an issue with the **Hover Info Card** on the **Live Map** website.
+> :computer: [Website] Added **Public Claims**, allowing players to view the total number of named and public Protection Stones, as well as visit publicly accessible claims.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
