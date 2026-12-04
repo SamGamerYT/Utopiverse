@@ -2,63 +2,9 @@
 > :grass: Significantly reduced the health of **Naughty Arena Bosses** to ensure players can complete the challenge if they're strong enough.
 > :grass: Added the **Santa's Favour** mechanic! Each day you're marked as Naughty, your chance of being Nice increases by **5%**, up to a maximum bonus of **20%**.
 > :grass: Added the **Christmas Event Journal**, allowing you to look back at what happened on specific dates, starting with the 2026 Christmas Event!
-> :grass: Fixed an issue where players could take items out of shelves at **Naughty or Nice** Event Zone.
+> :grass: Fixed an issue where players could take items out of shelves in the **Naughty or Nice Event Zone**.
 > :grass: Added **Overall Christmas Event Statistics**, allowing players to view the total claims made by everyone who participated in the event!
-> :grass: Added **"/warp events"** for quick navigation to **Christmas Event**.
-> :grass: Added **Christmas 2026 Monthlycrate**.
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
+> :grass: Added **"/warp events"** for quick access to the **Christmas Event**.
+> :grass: Added the **Christmas 2026 Monthly Crate**.
 > 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> :grass: 
-> 
-> **SERVER SHOP**
-> :grass: 
-> 
-> **FARMING**
-> :grass: 
-> 
-> **PHASES**
-> :grass: 
-> 
-> :Sparkles: [Store] 
-> 
-> **DUNGEON**
-> :grass: 
-> 
-> **COAL DUNGEON**
-> :grass: 
-> 
-> **CAVE DUNGEON**
-> :grass: 
-> 
-> **HOLOGRAMS**
-> :grass: 
-> 
-> **ISLAND**
-> :grass: 
-> 
-> **BANK**
-> :grass: 
-> 
-> **BLACKSMITH**
-> :grass: 
-> :grass: 
-> 
-> **REFINESHOP**
-> :grass: 
->  
 > **[ @Changelogs ]**
