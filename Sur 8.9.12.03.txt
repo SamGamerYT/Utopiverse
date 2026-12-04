@@ -86,6 +86,7 @@
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
+> :computer: [Website] Fixed **Hover Info Card** being buggy on **Live Map** website.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
