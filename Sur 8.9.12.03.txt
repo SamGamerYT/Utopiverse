@@ -88,7 +88,8 @@
 > **WEBSITE**
 > :computer: [Website] Fixed an issue with the **Hover Info Card** on the **Live Map** website.
 > :computer: [Website] Added **Public Claims**, allowing players to view the total number of named and public Protection Stones, as well as visit publicly accessible claims.
-> :computer: [Website] Added **Dark & Light Mode** toggle for **map.utopiverse.net** at bottom right corner.
+> :computer: [Website] Added a **Dark & Light Mode** toggle in the bottom right corner of **map.utopiverse.net**.
+> :computer: [Website] Introduced a fresh new **Voting Site** that matches the design of **map.utopiverse.net**.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
