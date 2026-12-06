@@ -90,6 +90,7 @@
 > :computer: [Website] Added **Public Claims**, allowing players to view the total number of named and public Protection Stones, as well as visit publicly accessible claims.
 > :computer: [Website] Added a **Dark & Light Mode** toggle in the bottom right corner of **map.utopiverse.net**.
 > :computer: [Website] Introduced a fresh new **Voting Site** & **Punishment Site** that matches the design of **map.utopiverse.net**.
+> :computer: [Website] Updated our dependencies version to the newest & table one for more quicker response.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
