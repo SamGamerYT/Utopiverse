@@ -1,5 +1,5 @@
 **Patch/Changes 8.9.12.03** *(Network Changes)*
-> :shiny: [Survival] 
+> :shiny: [Survival] Re-enabled the **Chunk Limit** rules. If you feel the limits are too strict, feel free to create a suggestion with alternative values.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
