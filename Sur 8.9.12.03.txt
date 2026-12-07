@@ -1,6 +1,6 @@
 **Patch/Changes 8.9.12.03** *(Network Changes)*
 > :shiny: [Survival] Re-enabled the **Chunk Limit** rules. If you feel the limits are too strict, feel free to create a suggestion with alternative values.
-> :shiny: [Survival] 
+> :shiny: [Survival] Updated the **Furniture Shop** crafting interface with a larger layout, making it easier to craft and interact with.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
