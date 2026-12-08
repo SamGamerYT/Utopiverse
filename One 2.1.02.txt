@@ -1,5 +1,5 @@
 **Patch/Changes 2.1.02** *[Oneblock]*
-> :grass: 
+> :grass: Added information about **Santa's Loyalty Reward** to **Santa's Interface**.
 > :grass: 
 > :grass: 
 > :grass: 
