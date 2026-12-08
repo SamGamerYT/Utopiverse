@@ -62,8 +62,8 @@
 > :shiny: [Necromancy Arena] 
 > 
 > **BLACKSMITH**
-> :shiny: [Survival] Added information about **Reroll Machine* at **"/blacksmith"**.
-> :shiny: [Survival] Added a new **Questline** about **Rowan the Forager** at **"/blacksmith"**.
+> :shiny: [Survival] Added information about the **Reroll Machine** at **"/blacksmith"**.
+> :shiny: [Survival] Added a new **Questline** featuring **Rowan the Forager** at **"/blacksmith"**.
 > :shiny: [Survival] 
 > 
 > **CODEX**
