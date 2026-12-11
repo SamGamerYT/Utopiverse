@@ -42,6 +42,7 @@
 > :shiny: [Survival] 
 > 
 > **FARMING**
+> :shiny: [Survival] You can now craft **Silver & Gold** tier logs through the **Farming NPC**.
 > :shiny: [Survival] 
 > 
 > **FISHING**
