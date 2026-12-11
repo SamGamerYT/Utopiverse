@@ -3,7 +3,7 @@
 > :shiny: [Survival] Updated the **Furniture Shop** crafting interface with a larger layout, making it easier to craft and interact with.
 > :shiny: [Survival] Added the **"/map"** command, providing information about our **Live Map** and how to access it.
 > :shiny: [Survival] Added information about **Santa's Loyalty Reward** to **Santa's Interface**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **83 new achievements** to Clan Achievements.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
