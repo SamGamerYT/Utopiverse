@@ -5,7 +5,7 @@
 > :shiny: [Survival] Added information about **Santa's Loyalty Reward** to **Santa's Interface**.
 > :shiny: [Survival] Added **100 new achievements** to Clan Achievements.
 > :shiny: [Survival] Added **23 new monthly efforts** to Clan Monthly Efforts Quests.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **Halloween 2026** monthlycrate to **"/lootbox"**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
