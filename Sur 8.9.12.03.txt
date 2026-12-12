@@ -65,6 +65,7 @@
 > **BLACKSMITH**
 > :shiny: [Survival] Added information about the **Reroll Machine** at **"/blacksmith"**.
 > :shiny: [Survival] Added a new **Questline** featuring **Rowan the Forager** at **"/blacksmith"**.
+> :shiny: [Survival] Disabled **Abilities** at **"/blacksmith"**.
 > :shiny: [Survival] 
 > 
 > **CODEX**
