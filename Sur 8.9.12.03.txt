@@ -8,7 +8,7 @@
 > :shiny: [Survival] Added the **Halloween 2026** Monthly Crate to **"/lootbox"**.
 > :shiny: [Survival] Updated **Player Vaults** messages with a more modern look.
 > :shiny: [Survival] Fixed an issue with the **Santa Reward Preview** for **T2**, where only one reward was displayed instead of all possible rewards.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **Clans Achievements Filter** in the **Achievements** interface.
 > 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
