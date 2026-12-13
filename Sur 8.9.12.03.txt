@@ -10,84 +10,13 @@
 > :shiny: [Survival] Fixed an issue with the **Santa Reward Preview** for **T2**, where only one reward was displayed instead of all possible rewards.
 > :shiny: [Survival] Added **Clans Achievements Filter** in the **Achievements** interface.
 > 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> 
-> **ENTITY CHANGES**
-> :shiny: [Survival] 
-> 
-> **TOURNAMENT**
-> :shiny: [Survival] 
-> 
-> **BANK**
-> :shiny: [Survival] 
-> 
 > **FARMING**
 > :shiny: [Survival] You can now craft **Silver & Gold** tier logs through the **Farming NPC**.
-> :shiny: [Survival] 
-> 
-> **FISHING**
-> :shiny: [Survival] 
-> 
-> **SHOP CHANGES**
-> :shiny: [Survival] 
-> 
-> **ARENA CHANGES**
-> :shiny: [Survival] 
-> 
-> :shiny: [Watchtower Arena] 
-> 
-> :shiny: [Hypogeum Arena] 
-> 
-> :shiny: [Underground Arena] 
-> 
-> :shiny: [Necromancy Arena] 
 > 
 > **BLACKSMITH**
 > :shiny: [Survival] Added information about the **Reroll Machine** at **"/blacksmith"**.
 > :shiny: [Survival] Added a new **Questline** featuring **Rowan the Forager** at **"/blacksmith"**.
 > :shiny: [Survival] Disabled **Abilities** at **"/blacksmith"**.
-> :shiny: [Survival] 
-> 
-> **CODEX**
-> :shiny: [Survival] 
-> 
-> **CRATES**
-> :shiny: [Survival] 
-> 
-> **TINKERER**
-> :shiny: [Survival] 
-> 
-> **DUNGEON**
-> :shiny: [Survival] 
-> 
-> **DUNGEON FROST CHANGES**
-> :shiny: [Survival] 
-> 
-> **DUNGEON VOLCANO CHANGES**
-> :shiny: [Survival] 
->  
-> **NETWORK**
-> :spaceheart1: [Network] 
 > 
 > **WEBSITE**
 > :computer: [Website] Fixed an issue with the **Hover Info Card** on the **Live Map** website.
@@ -95,61 +24,5 @@
 > :computer: [Website] Added a **Dark & Light Mode** toggle in the bottom right corner of **map.utopiverse.net**.
 > :computer: [Website] Introduced a fresh new **Voting Site** & **Punishment Site** that matches the design of **map.utopiverse.net**.
 > :computer: [Website] Updated our dependencies version to the newest & table one for more quicker response.
-> :computer: [Website] 
-> 
-> **WEBSTORE**
-> :computer: [Website] 
-> :shiny: [Survival] 
 > 
 > **[ @Changelogs ]**
-
-TO DO LIST:
-tik tok tag (freeby) 
-youtube tag (freeby) 
-
-**WEBSTORE**
-**DUNGEON DROPTABLE**
-**FISHING**
-
-**BUILD**
-
-**ARENA CHANGES**
-**UNDERGROUND ARENA CHANGES**
-**RPG LEVEL CHANGES**
-**AUTO RESPONSE**
-
-**PROTECTION STONE**
-:shiny: [Art] 
-:shiny: [Build] 
-*(Special Thanks to _Skmasykw)*
-:shiny: [Loot]
-:shiny: [Codex] 
-:shiny: [Proxy] 
-:shiny: [Global] 
-:shiny: [Dungeon]
-:shiny: [Discord] 
-:shiny: [Bedrock]
-:shiny: [Christmas] 
-:shiny: [Hypogeum Arena]
-:shiny: [Underground Arena]
-:Sparkles: [Store]
-
-:shiny: [Java] 
-:shiny: [Textures]
-
-
-**/SHOP**
-**BOSS ZONE CHANGES**
-**AUTO RESPONSE**
-**JAVA**
-**CRATES**
-**BEDROCK**
-**WEBSITE**
-**TEXTURES**
-**REPAIR STONES**
-**SHOP CHANGES**
-
-**DUNGEON MINE CHANGES**
-**DUNGEON FROST CHANGES**
-**DUNGEON VOLCANO CHANGES**
-**DUNGEON WASTELAND CHANGES**
