@@ -3,7 +3,7 @@
 > :shiny: [Survival] Updated the **Furniture Shop** crafting interface with a larger layout, making it easier to craft and interact with.
 > :shiny: [Survival] Added the **"/map"** command, providing information about our **Live Map** and how to access it.
 > :shiny: [Survival] Added information about **Santa's Loyalty Reward** to **Santa's Interface**.
-> :shiny: [Survival] Added **100 new achievements** to Clan Achievements.
+> :shiny: [Survival] Added **105 new achievements** to Clan Achievements.
 > :shiny: [Survival] Added **23 new monthly efforts** to Clan Monthly Efforts Quests.
 > :shiny: [Survival] Added the **Halloween 2026** Monthly Crate to **"/lootbox"**.
 > :shiny: [Survival] Updated **Player Vaults** messages with a more modern look.
