@@ -1,6 +1,6 @@
 **Patch/Changes 8.9.12.04** *(Network Changes)*
 > :shiny: [Survival] **"/warp bar"** can now also be accessed using **"/warp pub"**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Fixed a durability issue with the **Yuletide Hoodie**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
