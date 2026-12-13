@@ -2,6 +2,7 @@
 
 :book~1: [QOL] 
 :book~1: Fixed **"/shop"** not having a buy confirmation button. *(03-Dec-2025)*
+:book~1: Fixed **"/is missions"** not working as **Regular Rankup**. *(12-Dec-2026)*
 :book~1: 
 
 **[ @Changelogs ]**
