@@ -1,7 +1,7 @@
 **Patch/Changes 8.9.12.04** *(Network Changes)*
 > :shiny: [Survival] **"/warp bar"** can now also be accessed using **"/warp pub"**.
 > :shiny: [Survival] Fixed a durability issue with the **Yuletide Hoodie**.
-> :shiny: [Survival] Introducing **Clan Projects**! You can now complete various projects and earn rewards!
+> :shiny: [Survival] Introducing **Clan Projects**! Work together with your Clan to gather resources, complete objectives and earn exclusive rewards.
 > :shiny: [Survival] Redesigned the **Clans Building** near **"/spawn"** to better fit the clan theme.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
