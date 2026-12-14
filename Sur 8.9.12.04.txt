@@ -4,17 +4,11 @@
 > :shiny: [Survival] Introducing **Clan Projects**! Work together with your Clan to gather resources, complete objectives and earn exclusive rewards.
 > :shiny: [Survival] Added **8 Clan Projects**, with two projects releasing each month from December 2026 through March 2027.
 > :shiny: [Survival] The first two projects, **Deepstone Works** and **Rimewater Lodge**, will unlock on December 15th and 25th respectively.
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-> :shiny: [Survival] 
-
-
-> :shiny: [Survival] 
-> :shiny: [Survival] 
 > :shiny: [Survival] Redesigned the **Clans Building** near **/spawn** to better fit the Clan theme.
 > :shiny: [Survival] Added two new **Clan Project Holograms** displaying upcoming projects, opening dates, level requirements, active project progress and personal contributions.
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
 > 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
