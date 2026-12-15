@@ -6,7 +6,7 @@
 > :shiny: [Survival] The first two projects, **Deepstone Works** and **Rimewater Lodge**, will unlock on December 15th and 25th respectively.
 > :shiny: [Survival] Redesigned the **Clans Building** near **/spawn** to better fit the Clan theme.
 > :shiny: [Survival] Added two new **Clan Project Holograms** displaying upcoming projects, opening dates, level requirements, active project progress and personal contributions.
-> :shiny: [Survival] 
+> :shiny: [Survival] Fixed an issue where the **Diverse Hunters** monthly Joint Efforts clan objective wasn't working properly.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > 
