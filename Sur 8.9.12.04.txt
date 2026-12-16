@@ -8,7 +8,7 @@
 > :shiny: [Survival] Added two new **Clan Project Holograms** displaying upcoming projects, opening dates, level requirements, active project progress and personal contributions.
 > :shiny: [Survival] Fixed an issue where the **Diverse Hunters** monthly Joint Efforts clan objective wasn't working properly.
 > :shiny: [Survival] Added **"/reequip"**, allowing players to refresh their **Armoury** and recalculate their RPG statistics without manually re-equipping their items.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added a new **Armoury Refresh** tip hologram in the **Dungeon Zone** to inform players about this feature.
 > 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
