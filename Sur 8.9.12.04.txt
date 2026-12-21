@@ -14,7 +14,7 @@
 > :shiny: [Survival] Updated the description of certain **Clan Achievements** with more detailed descriptions instead of generic ones.
 > :shiny: [Survival] Fixed an issue where **Totem of Undying, Brewing, Shielding & other Clan Achievements** weren't working properly.
 > :shiny: [Survival] Upgrading gear will now display **stat increases** in the stats lore.
-> :shiny: [Survival] 
+> :shiny: [Survival] Fixed an issue with the **Yuletide Armour Set** where durability and armour stats weren't displaying on **Java Edition**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
