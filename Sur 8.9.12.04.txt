@@ -16,7 +16,7 @@
 > :shiny: [Survival] Upgrading gear will now display **stat increases** in the stats lore.
 > :shiny: [Survival] Fixed an issue with the **Yuletide Armour Set** where durability and armour stats weren't displaying on **Java Edition**.
 > :shiny: [Survival] Fixed a bug where players couldn't use scrolls, skill boosters, and other consumables in the **Frost Dungeon** spawn area.
-> :shiny: [Survival] 
+> :shiny: [Survival] Fixed an issue where the **Community NPC** at **"/spawn"** directed players to the **Tutorial Zone** instead of opening the **Community Interface**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
