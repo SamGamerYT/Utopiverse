@@ -3,7 +3,7 @@
 > :shiny: [Survival] Upgraded to a more robust forms system for improved reliability.
 > :shiny: [Survival] Updated **Blacksmith, Player Vaults, Pay & 10 other** Bedrock form interfaces to match our more modern design.
 > :shiny: [Survival] Added a confirmation prompt to the **"/pay"** command for **Bedrock Edition**, displaying the amount you are about to transfer.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added the **"/survey"** command, also accessible via **"/referral"**. Complete a quick survey about the server and earn rewards!
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
