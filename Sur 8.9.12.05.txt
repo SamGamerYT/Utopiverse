@@ -1,6 +1,6 @@
 **Patch/Changes 8.9.12.05** *(Network Changes)*
 > :shiny: [Survival] Updated **Frostborn Wings** so they are no longer consumed when interacting with **Sheep**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Upgraded to a more robust forms system for improved reliability.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
