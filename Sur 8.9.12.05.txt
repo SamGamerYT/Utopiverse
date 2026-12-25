@@ -6,7 +6,7 @@
 > :shiny: [Survival] Added the **"/survey"** command, also accessible via **"/referral"**. Complete a quick survey about the server and earn rewards!
 > :shiny: [Survival] Added a **Bedrock Settings** option to the **Guide Menu**, allowing **Bedrock Players** to enable a custom shop menu.
 > :shiny: [Survival] Improved the descriptions in **Clan Projects** to clearly explain what needs to be done for each request.
-> :shiny: [Survival] 
+> :shiny: [Survival] Removed **"/playerwarp"** command alias.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > 
