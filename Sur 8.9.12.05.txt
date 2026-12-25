@@ -53,7 +53,7 @@
 > **ARENA CHANGES**
 > :shiny: [Survival] 
 > 
-> :shiny: [Watchtower Arena] 
+> :shiny: [Watchtower Arena] Lowered the ceiling barriers to prevent spiders from climbing all the way to the top.
 > 
 > :shiny: [Hypogeum Arena] 
 > 
