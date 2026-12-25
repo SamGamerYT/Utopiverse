@@ -62,6 +62,7 @@
 > :shiny: [Necromancy Arena] 
 > 
 > **BLACKSMITH**
+> :shiny: [Survival] Added an informational hologram for the **"/reequip"** command.
 > :shiny: [Survival] 
 > 
 > **CODEX**
