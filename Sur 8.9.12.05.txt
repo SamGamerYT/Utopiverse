@@ -5,7 +5,7 @@
 > :shiny: [Survival] Added a confirmation prompt to the **"/pay"** command for **Bedrock Edition**, displaying the amount you are about to transfer.
 > :shiny: [Survival] Added the **"/survey"** command, also accessible via **"/referral"**. Complete a quick survey about the server and earn rewards!
 > :shiny: [Survival] Added a **Bedrock Settings** option to the **Guide Menu**, allowing **Bedrock Players** to enable a custom shop menu.
-> :shiny: [Survival] 
+> :shiny: [Survival] Improved the information on **Clans Projects**, now it will explain what needs to be done for each request.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
