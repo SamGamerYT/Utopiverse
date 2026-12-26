@@ -8,7 +8,7 @@
 > :shiny: [Survival] Improved the descriptions in **Clan Projects** to clearly explain what needs to be done for each request.
 > :shiny: [Survival] Removed **"/playerwarp"** command alias.
 > :shiny: [Survival] Fixed an issue where **"/pwarps"** wasn't working properly or opening the interface.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **5 new Sapphire Ore achievements** for clans to complete.
 > 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
