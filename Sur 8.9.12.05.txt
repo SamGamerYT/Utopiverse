@@ -11,7 +11,7 @@
 > :shiny: [Survival] Added **5 new Sapphire Ore achievements** for clans to complete.
 > 
 > :shiny: [Survival] Improved **Mob & Boss Balancing**, allowing **Warden, Wither & Ender Dragon** to have levels, adjusting health, damage, and progression for a more balanced experience.
-> :shiny: [Survival] 
+> :shiny: [Survival] Improved **Mob Levelling** with better difficulty scaling and more balanced mob levels as you explore further from spawn.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
