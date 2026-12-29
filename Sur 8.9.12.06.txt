@@ -81,6 +81,7 @@
 > :shiny: [Survival] Added **Cobalt Ore** as a new custom ore in the **Frost Dungeon**.
 > :shiny: [Survival] Added a showcase of **Tin Ore** and **Cobalt Ore** inside the Essence Trader's house in the **Frost Dungeon**.
 > :shiny: [Survival] Removed **Fang the Adventurer** NPC from **"/warp frost"**. He's been with us for 3 years, but sadly, he's no longer needed.
+> :shiny: [Survival] Added an **Ores Tip** hologram at the entrance of the **Frost Dungeon**.
 > :shiny: [Survival] 
 > 
 > **DUNGEON VOLCANO CHANGES**
