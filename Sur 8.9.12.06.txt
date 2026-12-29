@@ -78,7 +78,7 @@
 > 
 > **DUNGEON FROST CHANGES**
 > :shiny: [Survival] Removed **Froglights** from the **Custom Ore** system.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **Cobalt Ore** as a new custom ore in the **Frost Dungeon**.
 > :shiny: [Survival] 
 > 
 > **DUNGEON VOLCANO CHANGES**
