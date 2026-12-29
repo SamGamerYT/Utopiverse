@@ -77,6 +77,8 @@
 > :shiny: [Survival] 
 > 
 > **DUNGEON FROST CHANGES**
+> :shiny: [Survival] Removed **Froglights** from the **Custom Ore** system.
+> :shiny: [Survival] 
 > :shiny: [Survival] 
 > 
 > **DUNGEON VOLCANO CHANGES**
