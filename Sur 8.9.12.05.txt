@@ -14,7 +14,7 @@
 > :shiny: [Survival] Improved **Mob Levelling** with better difficulty scaling and more balanced mob levels as you explore further from spawn.
 > :shiny: [Survival] Fixed an issue where **custom crops** were growing faster than intended.
 > :shiny: [Survival] Changed the rarity of **Geode** from **Mythical** to **Uncommon**.
-> :shiny: [Survival] 
+> :shiny: [Survival] Relocated the **Geode Crusher** machine to the **Marketplace** at **"/spawn"**.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
