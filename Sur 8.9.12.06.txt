@@ -62,6 +62,7 @@
 > :shiny: [Necromancy Arena] 
 > 
 > **BLACKSMITH**
+> :shiny: [Survival] Relocated the **Aaron NPC** to a nearby spot to make room for the **Metalsmith House**.
 > :shiny: [Survival] 
 > 
 > **CODEX**
@@ -82,6 +83,7 @@
 > :shiny: [Survival] Added a showcase of **Tin Ore** and **Cobalt Ore** inside the Essence Trader's house in the **Frost Dungeon**.
 > :shiny: [Survival] Removed **Fang the Adventurer** NPC from **"/warp frost"**. He's been with us for 3 years, but sadly, he's no longer needed.
 > :shiny: [Survival] Added an **Ores Tip** hologram at the entrance of the **Frost Dungeon**.
+> :shiny: [Survival] 
 > :shiny: [Survival] 
 > 
 > **DUNGEON VOLCANO CHANGES**
