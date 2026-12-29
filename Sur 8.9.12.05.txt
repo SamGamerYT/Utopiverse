@@ -87,6 +87,7 @@
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
+> :computer: [Website] Added **Small Caps**, **Gradient**, **Solid Colour** & **Experience Converter** tools to **https://utopiverse.net**.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
