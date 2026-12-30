@@ -93,6 +93,7 @@
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
+> :computer: [Website] Fixed an issue where Protection Stones weren't displaying on **https://map.utopiverse.net/survival**.
 > :computer: [Website] 
 > 
 > **WEBSTORE**
