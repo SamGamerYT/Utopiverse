@@ -2,7 +2,7 @@
 > :shiny: [Survival] Added **_Durzaaaa**, **Monk**, **Santa 1S_am**, and **Hearl95** plushies to the **Mystery Plushies Machine**.
 > :shiny: [Survival] Fixed a major issue where the **Prize Wheel** in the **Christmas Event** kept spinning and repeatedly giving players rewards.
 > :shiny: [Survival] Added a **Bulk Buy** option to the **Bedrock Shop** form interface.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added support for **K, M & B** abbreviations in the **"/pay"** Bedrock form interface.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
