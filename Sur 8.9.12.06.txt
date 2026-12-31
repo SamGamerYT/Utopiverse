@@ -10,7 +10,7 @@
 > :shiny: [Survival] Updated the **"/survey"** interface icons to better represent the websites & options.
 > :shiny: [Survival] Added a **"/survey"** hologram at **"/spawn"**.
 > 
-> :shiny: [Survival] 
+> :shiny: [Survival] Added **45 new Clan Achievements** related to depositing farming items.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
