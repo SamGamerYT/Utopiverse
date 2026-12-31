@@ -11,7 +11,7 @@
 > :shiny: [Survival] Added a **"/survey"** hologram at **"/spawn"**.
 > 
 > :shiny: [Survival] Added **45 new Clan Achievements** related to depositing farming items.
-> :shiny: [Survival] 
+> :shiny: [Survival] Added the **Clan Achievement Pinning** system, allowing clan management to pin specific achievements for members to focus on completing.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > :shiny: [Survival] 
