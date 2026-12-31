@@ -7,7 +7,7 @@
 > :shiny: [Survival] Significantly improved the **"/rtp"** system. You will no longer spawn inside player claims or on lava, water, or cacti.
 > :shiny: [Survival] The End world will now be displayed as **The End** instead of **world_the_end** on the scoreboard.
 > :shiny: [Survival] Nether world will now be displayed as **Nether** instead of **world_nether** on the scoreboard.
-> :shiny: [Survival] 
+> :shiny: [Survival] Updated the **"/survey"** interface icons to better represent the websites & options.
 > :shiny: [Survival] 
 > 
 > :shiny: [Survival] 
