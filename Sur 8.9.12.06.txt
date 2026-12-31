@@ -6,7 +6,7 @@
 > :shiny: [Survival] Fixed an issue where the **Artmap** cursor was incorrectly positioned for **Bedrock Edition** players.
 > :shiny: [Survival] Significantly improved the **"/rtp"** system. You will no longer spawn inside player claims or on lava, water, or cacti.
 > :shiny: [Survival] The End world will now be displayed as **The End** instead of **world_the_end** on the scoreboard.
-> :shiny: [Survival] 
+> :shiny: [Survival] Nether world will now be displayed as **Nether** instead of **world_nether** on the scoreboard.
 > :shiny: [Survival] 
 > :shiny: [Survival] 
 > 
