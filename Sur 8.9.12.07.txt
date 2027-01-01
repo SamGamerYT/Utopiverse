@@ -1,0 +1,157 @@
+**Patch/Changes 8.9.12.07** *(Network Changes)*
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> 
+> **ENTITY CHANGES**
+> :shiny: [Survival] 
+> 
+> **TOURNAMENT**
+> :shiny: [Survival] 
+> 
+> **BANK**
+> :shiny: [Survival] 
+> 
+> **FARMING**
+> :shiny: [Survival] 
+> 
+> **FISHING**
+> :shiny: [Survival] 
+> 
+> **SHOP CHANGES**
+> :shiny: [Survival] 
+> 
+> **ARENA CHANGES**
+> :shiny: [Survival] 
+> 
+> :shiny: [Watchtower Arena] 
+> 
+> :shiny: [Hypogeum Arena] 
+> 
+> :shiny: [Underground Arena] 
+> 
+> :shiny: [Necromancy Arena] 
+> 
+> **BLACKSMITH**
+> :shiny: [Survival] Relocated the **Aaron NPC** to a nearby spot to make room for the **Metalsmith House**.
+> :shiny: [Survival] 
+> 
+> **CODEX**
+> :shiny: [Survival] 
+> 
+> **CRATES**
+> :shiny: [Survival] 
+> 
+> **TINKERER**
+> :shiny: [Survival] 
+> 
+> **DUNGEON**
+> :shiny: [Survival] 
+> 
+> **DUNGEON FROST CHANGES**
+> :shiny: [Survival] Removed **Froglights** from the **Custom Ore** system.
+> :shiny: [Survival] Added **Cobalt Ore** as a new custom ore in the **Frost Dungeon**.
+> :shiny: [Survival] Added a showcase of **Tin Ore** and **Cobalt Ore** inside the Essence Trader's house in the **Frost Dungeon**.
+> :shiny: [Survival] Removed **Fang the Adventurer** NPC from **"/warp frost"**. He's been with us for 3 years, but sadly, he's no longer needed.
+> :shiny: [Survival] Added an **Ores Tip** hologram at the entrance of the **Frost Dungeon**.
+> :shiny: [Survival] 
+> :shiny: [Survival] 
+> 
+> **DUNGEON VOLCANO CHANGES**
+> :shiny: [Survival] 
+>  
+> **NETWORK**
+> :spaceheart1: [Network] Updated the **ESC Menu** for **Java Edition**.
+> :spaceheart1: [Network] Fixed an issue where **Player Heads** weren't displaying correctly for **Java Edition** players.
+> :spaceheart1: [Network] Significantly improved the **Java Edition Resource Pack**, which now loads nearly **40% faster**.
+> :spaceheart1: [Network] Updated the **Friends System**.
+> 
+> **WEBSITE**
+> :computer: [Website] Fixed an issue where Protection Stones weren't displaying on **https://map.utopiverse.net/survival**.
+> :computer: [Website] 
+> 
+> **WEBSTORE**
+> :computer: [Website] 
+> :shiny: [Survival] 
+> 
+> **[ @Changelogs ]**
+
+TO DO LIST:
+tik tok tag (freeby) 
+youtube tag (freeby) 
+
+**WEBSTORE**
+**DUNGEON DROPTABLE**
+**FISHING**
+
+**BUILD**
+
+**ARENA CHANGES**
+**UNDERGROUND ARENA CHANGES**
+**RPG LEVEL CHANGES**
+**AUTO RESPONSE**
+
+**PROTECTION STONE**
+:shiny: [Art] 
+:shiny: [Build] 
+*(Special Thanks to _Skmasykw)*
+:shiny: [Loot]
+:shiny: [Codex] 
+:shiny: [Proxy] 
+:shiny: [Global] 
+:shiny: [Dungeon]
+:shiny: [Discord] 
+:shiny: [Bedrock]
+:shiny: [Christmas] 
+:shiny: [Hypogeum Arena]
+:shiny: [Underground Arena]
+:Sparkles: [Store]
+
+:shiny: [Java] 
+:shiny: [Textures]
+
+
+**/SHOP**
+**BOSS ZONE CHANGES**
+**AUTO RESPONSE**
+**JAVA**
+**CRATES**
+**BEDROCK**
+**WEBSITE**
+**TEXTURES**
+**REPAIR STONES**
+**SHOP CHANGES**
+
+**DUNGEON MINE CHANGES**
+**DUNGEON FROST CHANGES**
+**DUNGEON VOLCANO CHANGES**
+**DUNGEON WASTELAND CHANGES**
