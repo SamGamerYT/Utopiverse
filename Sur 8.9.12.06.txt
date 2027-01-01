@@ -91,6 +91,7 @@
 >  
 > **NETWORK**
 > :spaceheart1: [Network] Updated the **ESC Menu** for **Java Edition**.
+> :spaceheart1: [Network] Fixed an issue where **Player Heads** weren't displaying correctly for **Java Edition** players.
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
