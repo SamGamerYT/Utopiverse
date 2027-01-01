@@ -90,6 +90,7 @@
 > :shiny: [Survival] 
 >  
 > **NETWORK**
+> :spaceheart1: [Network] Updated the **ESC Menu** for **Java Edition**.
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
