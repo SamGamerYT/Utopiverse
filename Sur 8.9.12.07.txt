@@ -83,6 +83,7 @@
 > :shiny: [Survival] 
 >  
 > **NETWORK**
+> :spaceheart1: [Network] Fixed over **593 models** that were sticking out of item frames on **Java Edition**.
 > :spaceheart1: [Network] 
 > 
 > **WEBSITE**
