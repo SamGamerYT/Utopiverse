@@ -62,7 +62,7 @@
 > :shiny: [Necromancy Arena] 
 > 
 > **BLACKSMITH**
-> :shiny: [Survival] 
+> :shiny: [Survival] Updated the icons of **10 Dungeon Loot** to match their respective ores.
 > 
 > **CODEX**
 > :shiny: [Survival] 
