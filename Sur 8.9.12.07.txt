@@ -65,6 +65,7 @@
 > :shiny: [Survival] Updated the icons of **10 Dungeon Loot** to match their respective ores.
 > :shiny: [Survival] Updated the lore of **Dungeon Loot** items to make it easier to find where to trade them.
 > :shiny: [Survival] Fixed **Dungeon Loot** descriptions appearing in italics for Bedrock players.
+> :shiny: [Survival] Renamed **Onix** to its correct spelling, **Onyx**.
 > 
 > **CODEX**
 > :shiny: [Survival] 
